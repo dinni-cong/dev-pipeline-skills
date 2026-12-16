@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Lead"
+  short_description: "API 계약과 업무 규칙을 구현하고 권한·데이터 변경을 테스트합니다"
+  default_prompt: "$backend-lead 스킬로 API의 권한과 오류 계약을 확인하고 요청한 서버 기능을 구현한 뒤 회귀 테스트를 실행해 주세요."

@@ -4,12 +4,17 @@ Codex에서 웹 개발 작업에 맞는 역할을 골라 쓰는 13개 스킬 모
 
 [개발 이력과 설계 결정](https://github.com/dinni-cong/dev-pipeline-skills/wiki) · [Pull requests](https://github.com/dinni-cong/dev-pipeline-skills/pulls)
 
-> **공개 범위**  현재 공개 저장소에는 사용 가이드가 있습니다. 아래 예시는 스킬 원본이 포함된 작업 사본에서 실행할 수 있습니다. README만 내려받으면 스킬은 등록되지 않습니다.
-
 ## 빠른 시작
 
+스킬팩 전체를 Git으로 내려받아 프로젝트 단위로 사용합니다.
+
+```sh
+git clone https://github.com/dinni-cong/dev-pipeline-skills.git
+cd dev-pipeline-skills
+```
+
 1. Codex에서 스킬팩의 루트 폴더를 열고 새 작업을 시작합니다. 루트에 `AGENTS.md`와 `skills/`, `knowledge/`, `templates/`가 있어야 합니다.
-2. `.agents/skills`가 `../skills`를 가리키는지 확인합니다. 기존 프로젝트에 적용할 때는 기존 지침과 등록된 스킬을 보존하고 상대 경로를 맞춥니다.
+2. `.agents/skills`가 `../skills`를 가리키는 심볼릭 링크인지 확인합니다. 기존 프로젝트에 적용할 때는 기존 지침과 등록된 스킬을 보존하고 상대 경로를 맞춥니다.
 3. 아래 예시 중 하나를 입력합니다. **목표, 바꿔도 되는 범위, 완료 조건**을 함께 적으면 결과를 확인하기 쉽습니다.
 
 ### 한 역할에 직접 요청하기
@@ -61,7 +66,7 @@ $solution-architect $dba 같은 날짜에 같은 장비를 두 번 예약할 수
 
 - 설계만 필요하면 “파일은 바꾸지 말고 설계와 검증 조건만 작성해 주세요”라고 범위를 정합니다.
 - 구현을 요청했다면 변경 파일, 실행한 검사, 기대값과 실제값, 남은 위험을 확인합니다. `PASS`는 일치, `FAIL`은 불일치, `N/A`는 적용 대상 밖, `NOT VERIFIED`는 근거 부족이나 미실행을 뜻합니다.
-- 기술 선택의 근거가 필요하면 “적용한 프로젝트 설정과 지식 문서, 확인하지 못한 가정을 구분해 주세요”라고 요청합니다. `knowledge/index.md`에서 분야별 자료를 찾을 수 있습니다. `templates/`는 기존 설정과 비교할 예시입니다.
+- 기술 선택의 근거가 필요하면 “적용한 프로젝트 설정과 지식 문서, 확인하지 못한 가정을 구분해 주세요”라고 요청합니다. [지식 베이스 색인](knowledge/index.md)에서 분야별 자료를 찾을 수 있습니다. `templates/`는 기존 설정과 비교할 예시입니다.
 
 ## 스킬팩 자체 검증
 
@@ -73,7 +78,7 @@ python3 -B -m unittest discover -s tests -v
 
 등록 경로, 역할별 지식 문서 연결, 설정 예시를 검사합니다. JavaScript 구문 검사에는 Node.js가, 프로젝트 범위 검사에는 macOS의 `sandbox-exec`과 Codex CLI가 필요합니다. 건너뛴 검사는 미검증으로 남깁니다.
 
-모델의 역할 선택은 `skills/skill-evaluator/references/scenarios.md`의 요청을 새 작업마다 하나씩 입력해 따로 평가합니다. 예상 역할을 미리 알려 주지 않고 실제 적용한 지침과 결과를 관찰합니다.
+모델의 역할 선택은 [평가 사례](skills/skill-evaluator/references/scenarios.md)의 요청을 새 작업마다 하나씩 입력해 따로 평가합니다. 예상 역할을 미리 알려 주지 않고 실제 적용한 지침과 결과를 관찰합니다.
 
 ## 변경 제안
 

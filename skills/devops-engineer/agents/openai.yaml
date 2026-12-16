@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevOps Engineer"
+  short_description: "최소 인프라와 배포 절차를 설계하고 검증·관측·복구 조건을 정합니다"
+  default_prompt: "$devops-engineer 스킬로 현 인프라에서 필요한 설정 변경과 배포 전 검사, 배포 후 관측 및 복구 절차를 정리해 주세요."

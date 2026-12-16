@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Designer"
+  short_description: "사용자 과제에 맞는 반응형 화면을 설계하고 구현 결과와 접근성을 검수합니다"
+  default_prompt: "$ui-ux-designer 스킬로 이 화면의 정보 위계와 반응형 동작을 설계하고 구현 화면에서 확인할 기준을 정리해 주세요."
