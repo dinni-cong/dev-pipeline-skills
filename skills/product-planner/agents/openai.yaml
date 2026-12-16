@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Planner"
+  short_description: "사용자 흐름과 업무 규칙을 화면 설계와 검증 가능한 인수 조건으로 구체화합니다"
+  default_prompt: "$product-planner 스킬로 요청 기능의 사용자 흐름과 화면별 와이어프레임, 예외 상황별 인수 조건을 작성해 주세요."

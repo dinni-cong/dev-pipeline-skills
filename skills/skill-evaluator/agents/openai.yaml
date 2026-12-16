@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Evaluator"
+  short_description: "동일한 요청에서 스킬 선택과 산출물 품질이 일관적인지 비교합니다"
+  default_prompt: "$skill-evaluator 스킬로 이번 스킬 변경 전후에 같은 사례를 적용해 동작 차이와 회귀 여부를 평가해 주세요."

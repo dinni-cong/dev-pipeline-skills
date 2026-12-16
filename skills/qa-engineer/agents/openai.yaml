@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Engineer"
+  short_description: "인수 조건에 맞춘 테스트를 설계하고 실행 결과와 회귀 여부를 검증합니다"
+  default_prompt: "$qa-engineer 스킬로 변경된 기능의 인수 조건별 테스트를 설계하고 허용된 로컬 검증 결과와 남은 위험을 정리해 주세요."

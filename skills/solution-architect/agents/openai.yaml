@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solution Architect"
+  short_description: "기존 구조에서 시작해 기술 선택과 시스템 간 계약을 설계합니다"
+  default_prompt: "$solution-architect 스킬로 현재 구조를 유지하는 안부터 검토하고 최소 설계와 연동 계약을 제안해 주세요."

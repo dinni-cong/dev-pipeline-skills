@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE · Forward Deployed Engineer"
+  short_description: "현업의 병목을 찾고 최소 구현으로 실제 업무 개선 효과를 검증합니다"
+  default_prompt: "$fde 스킬로 현업의 업무 흐름과 병목을 파악하고, 가장 작은 개선안과 효과를 확인할 방법을 제안해 주세요."

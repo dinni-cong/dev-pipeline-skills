@@ -1,0 +1,4 @@
+interface:
+  display_name: "DBA · Database Administrator"
+  short_description: "데이터 무결성과 조회 성능을 검토하고 안전한 스키마 변경안을 만듭니다"
+  default_prompt: "$dba 스킬로 스키마 변경이 기존 데이터와 조회에 미치는 영향을 검토하고 검증·복구 방법을 제안해 주세요."
